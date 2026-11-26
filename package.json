@@ -1,0 +1,16 @@
+{
+	"name": "gridpin-geocode",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Geocode the address property of a note with a local GridPin server",
+	"license": "Apache-2.0",
+	"type": "module",
+	"scripts": {
+		"build": "tsc --noEmit && node esbuild.config.mjs"
+	},
+	"devDependencies": {
+		"esbuild": "0.28.2",
+		"obsidian": "1.12.3",
+		"typescript": "5.9.3"
+	}
+}

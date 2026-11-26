@@ -1,0 +1,10 @@
+{
+	"id": "gridpin-geocode",
+	"name": "GridPin geocode",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Geocode the address property of a note into location coordinates for map views, with your own local GridPin server.",
+	"author": "GridPin",
+	"authorUrl": "https://gridpin.dev",
+	"isDesktopOnly": true
+}

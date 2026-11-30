@@ -20,7 +20,7 @@ is `http://127.0.0.1:8080`, your own computer. It contacts no other service, nee
 
 ## You need a server
 
-GridPin answers from one file per country. Files exist for Australia, Brazil, Canada, France, Germany, Italy, Mexico,
+GridPin answers from one file per country. Files exist for Australia, Belgium, Brazil, Canada, France, Germany, Italy, Mexico,
 the Netherlands, New Zealand, Poland, Serbia, Spain and the United States.
 
 With the [GridPin program](https://gridpin.dev/docs#install):
@@ -29,7 +29,7 @@ With the [GridPin program](https://gridpin.dev/docs#install):
 gridpin serve "$(gridpin sheets fetch fr)"
 ```
 
-Or with Docker (the tag is the country: `au br ca de es fr it mx nl nz pl rs us`; the image is linux/amd64):
+Or with Docker (the tag is the country: `au be br ca de es fr it mx nl nz pl rs us`; the image is linux/amd64):
 
 ```bash
 docker run --rm -p 127.0.0.1:8080:8080 ghcr.io/gridpin/gridpin:fr
